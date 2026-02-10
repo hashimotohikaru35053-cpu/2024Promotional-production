@@ -1,0 +1,279 @@
+/*各HTMLで共通しているもの*/
+@font-face {
+    font-family: "FirstFont";
+    src: url("../font/瀞ノグリッチ/瀞ノグリッチ黒体H1.otf")
+}
+
+:root {
+    --primary: #22d3ee;
+    --primary-dark: #0891b2;
+    --text: #f0f9ff;
+    --text-secondary: rgba(240, 249, 255, 0.8);
+    --background: #111827;
+    --background-light: rgba(17, 24, 39, 0.8);
+    --border: rgba(34, 211, 238, 0.3);
+}
+
+html,
+body {
+    overflow: auto;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    user-select: none;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+img {
+    /* pointer-events: none; */
+    -webkit-user-drag: none;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    min-height: 100vh;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    z-index: 50;
+    padding: 1rem;
+}
+
+.header-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: "FirstFont";
+}
+
+.header-title h1 {
+    font-size: 40px;
+    animation: blinkColor 2s ease infinite alternate, pulsate 3s ease infinite alternate;
+}
+
+.header-title h1:hover {
+    animation: glitch 1s infinite;
+}
+
+.header-title a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+header h2 {
+    text-align: center;
+}
+
+.nav ul {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.nav li {
+    position: relative;
+    color: var(--primary);
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.nav a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+/* Mega Menu */
+.mega-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 500px;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin-top: 0.5rem;
+}
+
+.mega-menu:hover {
+    /* display: grid; */
+    display: flex;
+}
+
+.mega-menu.active {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.mega-column {
+    padding: 1rem;
+    padding: 2px;
+    text-align: center;
+}
+
+.mega-column a {
+    display: block;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.mega-column img {
+    /*-ここは参照する画像ファイルと要相談-*/
+    width: 50%;
+    height: 50%;
+    /*----------*/
+    object-fit: cover;
+    border-radius: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.mega-column h3 {
+    color: var(--primary);
+    margin-top: 0.5rem;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.mega-column a:hover h3 {
+    color: #007bff;
+}
+
+/* Footer */
+footer {
+    background: #000;
+    text-align: center;
+    padding: 25px;
+    border-top: 2px solid #e0e0e0;
+    animation: blinkBorderTop 2s ease infinite alternate;
+}
+
+.footer-content {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.footer-section h4 {
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+.footer-section li {
+    margin: 0.5rem 0;
+    color: var(--text-secondary);
+}
+
+.footer-section a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-section a:hover {
+    color: var(--primary);
+}
+
+.team-name {
+    max-width: 1280px;
+    margin: 2rem auto 0;
+    padding-top: 2rem;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    color: var(--text-secondary);
+}
+
+main {
+    min-height: calc(100vh - 200px);
+    /* 200pxはheaderとfooterの高さの合計を想定 */
+    padding-bottom: 50px;
+    /* footerとの間に余白を追加 */
+}
+
+.wrapper {
+    /* 変更開始：上下左右中央に配置 */
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    margin: 200px auto 0 auto;
+    width: 60%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 200px;
+    border-radius: 5px;
+    animation: blinkBorder 2s ease infinite alternate;
+    /* 必要に応じて調整 */
+    /* 変更終了 */
+}
+
+.wrapper h1 {
+    font-family: "FirstFont";
+    animation: blinkColor 2s ease infinite alternate;
+    font-size: 50px;
+    margin-bottom: 30px;
+}
+
+.wrapper h2 {
+    font-family: "FirstFont";
+    color: #fff;
+}
+
+.text_date,
+.text_content {
+    color: #fff;
+    font-family: "FirstFont";
+}
+
+/* スプラッシュ画面のスタイル */
+#splash {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, #000428, #004e92);
+    /* 背景をサイバーチックなグラデーションに変更 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    z-index: 9999;
+    color: #00ffea;
+    /* ネオンカラー */
+    text-shadow: 0 0 10px #00ffea;
+    /* ネオン風の影 */
+    font-family: 'Orbitron', sans-serif;
+    /* サイバー感のあるフォント */
+}
+
+/* メインコンテンツは初期非表示 */
+#content {
+    display: none;
+}

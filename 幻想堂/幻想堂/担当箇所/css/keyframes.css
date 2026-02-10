@@ -1,0 +1,269 @@
+@keyframes blinkBorder {
+    0% {
+        border: 2px solid #e60000;
+    }
+
+    14% {
+        border: 2px solid #f39800;
+    }
+
+    28% {
+        border: 2px solid #fff100;
+    }
+
+    42% {
+        border: 2px solid #009944;
+    }
+
+    56% {
+        border: 2px solid #0068b7;
+    }
+
+    70% {
+        border: 2px solid #1d2088;
+    }
+
+    85% {
+        border: 2px solid #920783;
+    }
+
+    100% {
+        border: 2px solid #e60000;
+    }
+}
+
+@keyframes blinkBorderTop {
+    0% {
+        border-top: 2px solid #e60000;
+    }
+
+    14% {
+        border-top: 2px solid #f39800;
+    }
+
+    28% {
+        border-top: 2px solid #fff100;
+    }
+
+    42% {
+        border-top: 2px solid #009944;
+    }
+
+    56% {
+        border-top: 2px solid #0068b7;
+    }
+
+    70% {
+        border-top: 2px solid #1d2088;
+    }
+
+    85% {
+        border-top: 2px solid #920783;
+    }
+
+    100% {
+        border-top: 2px solid #e60000;
+    }
+}
+
+@keyframes blinkColor {
+    0% {
+        color: #e60000;
+    }
+
+    14% {
+        color: #920783;
+    }
+
+    28% {
+        color: #0068b7;
+
+    }
+
+    42% {
+        color: #009944;
+    }
+
+    56% {
+        color: #1d2088;
+    }
+
+    70% {
+        color: #fff100;
+    }
+
+    85% {
+        color: #f39800;
+    }
+
+    100% {
+        color: #e60000;
+    }
+}
+
+@keyframes glitch {
+    0% {
+        transform: skewX(0deg);
+    }
+
+    25% {
+        transform: skewX(10deg);
+    }
+
+    50% {
+        transform: skewX(-10deg);
+    }
+
+    75% {
+        transform: skewX(5deg);
+    }
+
+    100% {
+        transform: skewX(0deg);
+    }
+}
+
+@keyframes blinkColor {
+    0% {
+        color: #e60000;
+    }
+
+    14% {
+        color: #920783;
+    }
+
+    28% {
+        color: #0068b7;
+
+    }
+
+    42% {
+        color: #009944;
+    }
+
+    56% {
+        color: #1d2088;
+    }
+
+    70% {
+        color: #fff100;
+    }
+
+    85% {
+        color: #f39800;
+    }
+
+    100% {
+        color: #e60000;
+    }
+}
+
+@keyframes blinkBorderTop {
+    0% {
+        border-top: 2px solid #e60000;
+    }
+
+    14% {
+        border-top: 2px solid #f39800;
+    }
+
+    28% {
+        border-top: 2px solid #fff100;
+    }
+
+    42% {
+        border-top: 2px solid #009944;
+    }
+
+    56% {
+        border-top: 2px solid #0068b7;
+    }
+
+    70% {
+        border-top: 2px solid #1d2088;
+    }
+
+    85% {
+        border-top: 2px solid #920783;
+    }
+
+    100% {
+        border-top: 2px solid #e60000;
+    }
+}
+
+@keyframes menu-anim {
+    0% {
+        right: 0;
+        bottom: -99%;
+        width: 100%;
+    }
+
+    33% {
+        right: -99.5%;
+        bottom: -99%;
+        width: 100%;
+    }
+
+    66% {
+        right: -99.5%;
+        bottom: 0;
+        width: 100%;
+    }
+
+    100% {
+        bottom: 0;
+        right: 0;
+        width: 25%;
+    }
+}
+
+@keyframes pulsate {
+    100% {
+        text-shadow:
+            0 0 4px #fff,
+            0 0 11px #fff,
+            0 0 19px #fff,
+            0 0 40px #0068b7,
+            0 0 80px #0068b7,
+            0 0 90px #0068b7,
+            0 0 100px #0068b7,
+            0 0 150px #0068b7;
+    }
+
+    50% {
+        text-shadow:
+            0 0 4px #fff,
+            0 0 10.5px #fff,
+            0 0 18.5px #fff,
+            0 0 39px #8e1be6,
+            0 0 76px #8e1be6,
+            0 0 85px #8e1be6,
+            0 0 97px #8e1be6,
+            0 0 145px #8e1be6;
+    }
+
+    33% {
+        text-shadow:
+            0 0 4px #fff,
+            0 0 10.5px #fff,
+            0 0 18.5px #fff,
+            0 0 39px #ed8908,
+            0 0 76px #ed8908,
+            0 0 85px #ed8908,
+            0 0 97px #ed8908,
+            0 0 145px #ed8908;
+    }
+
+    0% {
+        text-shadow:
+            0 0 4px #fff,
+            0 0 10px #fff,
+            0 0 18px #fff,
+            0 0 38px #f09,
+            0 0 73px #f09,
+            0 0 80px #f09,
+            0 0 94px #f09,
+            0 0 140px #f09;
+    }
+}

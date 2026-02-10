@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>幻創堂</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/keyframes.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/ramdom.css">
+    <style>
+
+    </style>
+</head>
+
+<body>
+    <!-- スプラッシュ画面 -->
+    <div id="splash">ようこそ幻想郷へ</div>
+
+    <!-- メインコンテンツ -->
+    <div id="content">
+        <header>
+            <div class="header">
+                <div class="header-title">
+                    <a href="index.html">
+                        <h1>幻創堂</h1>
+                    </a>
+                </div>
+                <nav class="nav">
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="Info.html">Info</a></li> <!-- ../HEW/Info.html -->
+                        <li><a href="Products_page=1.html">Products</a></li>
+                        <li><a href="Feedback.html">Feedback</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <div class="hero">
+            </div>
+            <div class="counter">クリック数: <span id="clicks">0</span></div>
+            <div class="slider-container">
+                <div class="slider">
+                    <div class="slide-track">
+                        <div class="slide">
+                            <a href="AIbox/balloonAI.html">
+                                <img src="images/balloon.png" alt="風船">
+                                <div class=slide-content>
+                                    <h3>風船</h3>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="slide">
+                            <a href="AIbox/mirroAI.html">
+                                <img src="images/mirro.png" alt="鏡">
+                                <div class="slide-content">
+                                    <h3>魔法の鏡</h3>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="slide">
+                            <a href="AIbox/desertAI.html">
+                                <img src="images/desert.png" alt="砂時計">
+                                <div class="slide-content">
+                                    <h3>砂時計</h3>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="slide">
+                            <a href="AIbox/keyAI.html">
+                                <img src="images/key.png" alt="Machine Learning">
+                                <div class="slide-content">
+                                    <h3>謎の鍵</h3>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="slide">
+                            <a href="AIbox/negiAI.html">
+                                <img src="images/negi.png" alt="AI Systems">
+                                <div class="slide-content">
+                                    <h3>ネギ</h3>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="slide">
+                            <a href="AIbox/saddleAI.html">
+                                <img src="images/saddle.png" alt="Machine Learning">
+                                <div class="slide-content">
+                                    <h3>サドル</h3>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <button class="slider-prev">&#10094;</button>
+                    <button class="slider-next">&#10095;</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Staff</h4>
+                    <ul>
+                        <li>窪田 拓矢</li>
+                        <li>田中 伶磨</li>
+                        <li>寺島 武博</li>
+                        <li>南雲 智仁</li>
+                        <li>橋本 洸</li>
+                        <li>森 清翔</li>
+                        <li>WANG JUQIANG</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Access</h4>
+                    <ul>
+                        <li>個人向け</li>
+                        <li>法人向け</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>School</h4>
+                    <ul>
+                        <li><a href="https://www.hal.ac.jp/tokyo">HAL東京</a></li>
+                        <li><a href="https://www.hal.ac.jp/osaka">HAL大阪</a></li>
+                        <li><a href="https://www.hal.ac.jp/nagoya">HAL名古屋</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="team-name">
+                <small>@AI Rebellion</small>
+            </div>
+        </footer>
+    </div>
+
+    <script src="JavaScript/slider.js"></script>
+    <script src="JavaScript/megamenu.js"></script>
+    <script src="JavaScript/scam_site.js"></script>
+    <script>
+        // サイト完全読み込み後にスプラッシュ画面を非表示
+        window.addEventListener('load', function () {
+            // 表示時間（例:2000ミリ秒）
+            setTimeout(function () {
+                const splash = document.getElementById('splash');
+                splash.style.display = 'none';
+                document.getElementById('content').style.display = 'block';
+            }, 2000);
+        });
+    </script>
+</body>
+
+</html>

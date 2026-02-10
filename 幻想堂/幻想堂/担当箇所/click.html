@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>幻創堂</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/keyframes.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/ramdom.css">
+    <style>
+        /* 画面いっぱいのオーバーレイスタイル (サイバーチックに変更) */
+        #preOverlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, #0f0, #000);
+            z-index: 9999;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 2em;
+            font-family: 'Orbitron', sans-serif;
+            /* デジタル風フォント */
+            color: #0ff;
+            text-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff;
+            animation: neonFlicker 1.5s infinite alternate;
+        }
+
+        @keyframes neonFlicker {
+            from {
+                opacity: 1;
+            }
+
+            to {
+                opacity: 0.7;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- オーバーレイ要素をbody最上部に追加 -->
+    <div id="preOverlay">引っかかりましたね</div>
+    <header>
+        <div class="header">
+            <div class="header-title">
+                <a href="index.html">
+                    <h1>幻創堂</h1>
+                </a>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="#">Info</a></li> <!-- ../HEW/Info.html -->
+                    <li><a href="Products_page=1.html">Products</a></li>
+                    <li><a href="Feedback.html">Feedback</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main style="margin-top: 140px;">
+        <div style="text-align: center;">
+            <video id="studyVideo" src="images/study.mov" loop controls playsinline preload="auto"
+                style="max-width: 100%; height: auto;"></video>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Staff</h4>
+                <ul>
+                    <li>窪田 拓矢</li>
+                    <li>田中 伶磨</li>
+                    <li>寺島 武博</li>
+                    <li>南雲 智仁</li>
+                    <li>橋本 洸</li>
+                    <li>森 清翔</li>
+                    <li>WANG JUQIANG</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Access</h4>
+                <ul>
+                    <li>個人向け</li>
+                    <li>法人向け</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>School</h4>
+                <ul>
+                    <li><a href="https://www.hal.ac.jp/tokyo">HAL東京</a></li>
+                    <li><a href="https://www.hal.ac.jp/osaka">HAL大阪</a></li>
+                    <li><a href="https://www.hal.ac.jp/nagoya">HAL名古屋</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="team-name">
+            <small>@AI Rebellion</small>
+        </div>
+    </footer>
+    <script src="JavaScript/megamenu.js"></script>
+    <script>
+        // オーバーレイを一定時間後に非表示にして動画を自動再生する処理
+        window.addEventListener("load", function () {
+            setTimeout(function () {
+                var overlay = document.getElementById("preOverlay");
+                if (overlay) {
+                    overlay.style.display = "none";
+                }
+                // オーバーレイが非表示になった後、動画を自動再生
+                triggerVideoPlay();
+            }, 2000);
+        });
+
+        // イベントを検知して少しでもマウスが動いたら動画を再生
+        function triggerVideoPlay() {
+            var video = document.getElementById("studyVideo");
+            if (video && video.paused) {
+                video.play().then(function () {
+                    console.log("動画の再生に成功しました。");
+                    removeEventListeners();
+                }).catch(function (error) {
+                    console.error("動画再生エラー:", error);
+                });
+            }
+        }
+        function removeEventListeners() {
+            document.removeEventListener("mousemove", triggerVideoPlay);
+            document.removeEventListener("touchmove", triggerVideoPlay);
+            document.removeEventListener("click", triggerVideoPlay);
+        }
+        document.addEventListener("mousemove", triggerVideoPlay);
+        document.addEventListener("touchmove", triggerVideoPlay);
+        document.addEventListener("click", triggerVideoPlay);
+    </script>
+
+</body>
+
+</html>

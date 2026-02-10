@@ -1,0 +1,35 @@
+/* クリックカウンターのスタイル */
+.counter {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 10px 20px;
+    border-radius: 20px;
+    backdrop-filter: blur(5px);
+}
+
+/* クリックボタンのスタイル */
+.click-button {
+    position: absolute;
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: transform 0.1s ease-out;
+}
+
+/* ホバー時のエフェクト */
+.click-button:hover {
+    transform: scale(1.1);
+    background-color: #357abd;
+}
+
+/* 挑戦できなかったときのメッセージ */
+.message {
+    font-size: 24px;
+    font-weight: bold;
+}

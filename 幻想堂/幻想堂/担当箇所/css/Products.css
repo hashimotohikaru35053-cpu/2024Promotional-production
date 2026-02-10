@@ -1,0 +1,85 @@
+body {
+    background-color: #07132B;
+}
+
+main {
+    background-image: url(../images/collection_back.png);
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    background-size: cover;
+}
+
+.AI_listbox {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    /* セクション間の隙間 */
+    max-width: 1200px;
+    /* 3列で表示するために十分な幅を確保 */
+    margin: 0 auto;
+    padding: 5rem;
+}
+
+.AI_listbox a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.up_list,
+.down_list {
+    /* 固定幅を外してフレックスアイテムとして設定 */
+    flex: 1 1 calc(33.333% - 2rem);
+    max-width: calc(33.333% - 2rem);
+    background-color: #000000;
+    border: 4px solid #0068b7;
+    border-radius: 15px;
+    /* 角を丸くする */
+    height: 285px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    box-sizing: border-box;
+}
+
+
+
+img {
+    width: 100%;
+    height: auto;
+    max-width: 340px;
+    border-radius: 10px;
+    /* 画像の角も少し丸く */
+    margin-bottom: 10px;
+    /* テキストとの間隔 */
+}
+
+h3 {
+    margin-top: 5px;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+a {
+    color: #ffffff;
+    font-size: 18px;
+}
+
+strong {
+    font-size: 25px;
+}
+
+@media screen and (max-width: 768px) {
+    .AI_listbox {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .up_list,
+    .down_list {
+        flex: 0 0 50%;
+        box-sizing: border-box;
+    }
+}
